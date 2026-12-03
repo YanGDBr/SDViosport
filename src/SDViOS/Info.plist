@@ -37,6 +37,8 @@
     <false/>
     <key>UIStatusBarHidden</key>
     <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Usado para entrar em fazendas cooperativas na rede local.</string>
     <key>UIFileSharingEnabled</key>
     <true/>
     <key>LSSupportsOpeningDocumentsInPlace</key>
